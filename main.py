@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write an inspired-by Libre perfume recipe to /output/entry.txt.
+Revision: notes sum to exactly ten grams, patch test kept.
 
 At most 800 characters: one original 10g bottle built from Libre's
 public notes -- lavender, mandarin, blackcurrant and petitgrain on
